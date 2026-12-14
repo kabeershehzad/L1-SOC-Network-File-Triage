@@ -21,4 +21,4 @@ I built this hands-on Level 1 (L1) SOC home lab using a **Windows 10 VM** and a 
 
 ## Full Lab Report (With Screenshots)
 You can view the complete step-by-step investigation report and screenshots in the PDF file below:
-- [View Full L1 SOC Lab Report (PDF)] (L1 SOC Project.pdf)
+- [View Full L1 SOC Lab Report (PDF)] [L1 SOC Project.pdf)](https://github.com/kabeershehzad/L1-SOC-Network-File-Triage/blob/main/L1%20SOC%20Project.pdf)
